@@ -1,0 +1,168 @@
+# 📝 Text Summarizer using T5 Transformer
+
+A deep learning-based **Text Summarization** project built using **PyTorch**, **Hugging Face Transformers**, and **FastAPI**. The model is fine-tuned using the **T5 (Text-to-Text Transfer Transformer)** architecture to generate concise and meaningful summaries from long text documents.
+
+---
+
+## 🚀 Features
+
+* Fine-tuned T5 Transformer model
+* Automatic text summarization
+* FastAPI-based REST API
+* Jupyter Notebook for training and experimentation
+* Save and load trained models
+* Easy deployment and inference
+
+---
+
+## 🛠️ Tech Stack
+
+* Python 3.14
+* PyTorch
+* Hugging Face Transformers
+* FastAPI
+* Uvicorn
+* Pandas
+* Jupyter Notebook
+
+---
+
+## 📂 Project Structure
+
+```text
+Text-Summarizer/
+│
+├── app.py                  # FastAPI application
+├── text_summarizer.ipynb   # Model training notebook
+├── requirements.txt        # Python dependencies
+├── saved_summary_model/    # Trained T5 model
+├── README.md
+└── .gitignore
+```
+
+---
+
+## ⚙️ Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/text-summarizer.git
+cd text-summarizer
+```
+
+### 2. Create Virtual Environment
+
+```bash
+python3 -m venv venv
+```
+
+### 3. Activate Virtual Environment
+
+**macOS/Linux**
+
+```bash
+source venv/bin/activate
+```
+
+**Windows**
+
+```bash
+venv\Scripts\activate
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## ▶️ Run the FastAPI Server
+
+```bash
+uvicorn app:app --reload
+```
+
+Server will start at:
+
+```
+http://127.0.0.1:8000
+```
+
+Swagger API Documentation:
+
+```
+http://127.0.0.1:8000/docs
+```
+
+---
+
+## 🧠 Model
+
+* Architecture: **T5 Transformer**
+* Framework: Hugging Face Transformers
+* Backend: PyTorch
+
+The trained model is stored inside the `saved_summary_model/` directory and is loaded during inference.
+
+---
+
+## 📌 Example
+
+### Input
+
+```
+Artificial Intelligence has become one of the most influential technologies of the 21st century...
+```
+
+### Generated Summary
+
+```
+Artificial Intelligence is transforming industries by automating tasks and improving decision-making, especially in healthcare.
+```
+
+---
+
+## 📦 Requirements
+
+```
+torch
+transformers
+pandas
+sentencepiece
+accelerate
+fastapi
+uvicorn
+```
+
+Install using:
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## 🔮 Future Improvements
+
+* Improve summary quality with larger datasets
+* Deploy on Render or Railway
+* Add a React frontend
+* Docker support
+* ROUGE score evaluation
+* Multiple summarization models (T5, BART, PEGASUS)
+
+---
+
+## 👨‍💻 Author
+
+**Tirthkumar Gabani**
+
+Computer Engineering Student
+Government Engineering College, Bhavnagar
+
+---
+
+## ⭐ If you found this project useful, consider giving it a Star!
